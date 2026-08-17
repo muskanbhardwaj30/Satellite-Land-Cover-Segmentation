@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../satellite land cover segmentation/__pycache__"
+		},
+		{
+			"path": "../satellite land cover segmentation/data"
+		}
+	],
+	"settings": {}
+}
